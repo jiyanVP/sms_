@@ -117,6 +117,8 @@ class ContactManager:
                 self.view_contacts()
             elif kod == "4":
                 self.delete_contact()
+            elif kod == '5':
+                self.send_sms()
             elif kod == "6":
                 print("<< Siz tizimdan chiqdingiz >>")
                 break
